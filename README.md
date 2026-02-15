@@ -1,5 +1,5 @@
 
----
+
 
 ## 🚀 Cara Menjalankan Project
 
@@ -9,7 +9,7 @@
 
 Tidak membutuhkan server atau database karena menggunakan data statis.
 
----
+
 
 ## 💳 Simulasi Pembayaran
 
@@ -17,7 +17,7 @@ Tidak membutuhkan server atau database karena menggunakan data statis.
 - Status peserta akan berubah menjadi **Lunas**
 - Counter total lunas akan otomatis bertambah
 
----
+
 
 ## 🎯 Tujuan Project
 
@@ -28,7 +28,7 @@ Project ini dibuat untuk latihan:
 - Styling dengan Bootstrap
 - Struktur project front-end sederhana
 
----
+
 
 ## 👨‍💻 Author
 
